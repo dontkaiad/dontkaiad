@@ -7,9 +7,9 @@
 `AI / LLM Engineer` · `witch in prod` · `self-taught`
 
 [![Telegram](https://img.shields.io/badge/Telegram-0D0D12?style=flat-square&logo=telegram&logoColor=5EE6D0)](https://t.me/hey_lark)
-[![Email](https://img.shields.io/badge/Email-0D0D12?style=flat-square&logo=gmail&logoColor=5EE6D0)](mailto:icymirum@gmail.com)
+[![Email](https://img.shields.io/badge/Email-0D0D12?style=flat-square&logo=gmail&logoColor=5EE6D0)](mailto:kai@heylark.dev)
 [![GitHub](https://img.shields.io/badge/GitHub-0D0D12?style=flat-square&logo=github&logoColor=5EE6D0)](https://github.com/dontkaiad)
-[![Open to work](https://img.shields.io/badge/open%20to%20work-remote%20%2F%20relocation-5EE6D0?style=flat-square&labelColor=0D0D12)](mailto:icymirum@gmail.com)
+[![Open to work](https://img.shields.io/badge/open%20to%20work-remote%20%2F%20relocation-5EE6D0?style=flat-square&labelColor=0D0D12)](mailto:kai@heylark.dev)
 
 </div>
 <table>
@@ -70,7 +70,7 @@
 
 🚀 **Current queue:** Applied AI / LLM Engineer — building LLM systems on APIs   
 🎯 **Looking for ranked team:** remote or relocation — Europe (PL / CZ / RS / CY pref.)  
-📫 **Add me:** [![Telegram](https://img.shields.io/badge/Telegram-0D0D12?style=flat-square&logo=telegram&logoColor=5EE6D0)](https://t.me/hey_lark) [![Email](https://img.shields.io/badge/Email-0D0D12?style=flat-square&logo=gmail&logoColor=5EE6D0)](mailto:icymirum@gmail.com) [![GitHub](https://img.shields.io/badge/GitHub-0D0D12?style=flat-square&logo=github&logoColor=5EE6D0)](https://github.com/dontkaiad)
+📫 **Add me:** [![Telegram](https://img.shields.io/badge/Telegram-0D0D12?style=flat-square&logo=telegram&logoColor=5EE6D0)](https://t.me/hey_lark) [![Email](https://img.shields.io/badge/Email-0D0D12?style=flat-square&logo=gmail&logoColor=5EE6D0)](mailto:kai@heylark.dev) [![GitHub](https://img.shields.io/badge/GitHub-0D0D12?style=flat-square&logo=github&logoColor=5EE6D0)](https://github.com/dontkaiad)
 
 
 <details>
