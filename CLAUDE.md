@@ -9,3 +9,7 @@ Rules for anyone (a person or an assistant) working on this repository.
 - Git history is not rewritten.
 - Before committing, `git var GIT_AUTHOR_IDENT GIT_COMMITTER_IDENT` must show exactly that author. The `GIT_AUTHOR_*` / `GIT_COMMITTER_*` environment variables beat `git config`, so they count too.
 - Squash a PR locally (`git merge --squash` on a detached `origin/main`, push to `main`, close the PR with the commit hash). The GitHub merge button takes the author address from the account settings, not from this rule.
+
+## Tests
+
+Run only the tests that relate to the change. They passed: stop. No full run, no second run of what is green, no extra checks «to be sure»: the full run is CI's job. The same holds for every sub-agent.
